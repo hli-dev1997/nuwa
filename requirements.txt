@@ -1,0 +1,30 @@
+# =============================================================================
+# Nuwa (补天) - Python Dependencies / Python 依赖
+# =============================================================================
+# A tool for auto-generating Java unit tests via UI automation
+# 一个通过 UI 自动化生成 Java 单元测试的工具
+# =============================================================================
+
+# GUI automation library for mouse/keyboard control
+# GUI 自动化库，用于鼠标/键盘控制
+pyautogui>=0.9.54
+
+# Clipboard operations for copy/paste
+# 剪贴板操作，用于复制/粘贴
+pyperclip>=1.8.2
+
+# Window management for finding and activating windows
+# 窗口管理，用于查找和激活窗口
+pygetwindow>=0.0.9
+
+# File system monitoring for watching test file creation
+# 文件系统监控，用于监视测试文件创建
+watchdog>=3.0.0
+
+# Image processing for screenshot matching (dependency of pyautogui)
+# 图像处理，用于截图匹配（pyautogui 的依赖）
+opencv-python>=4.8.0
+
+# Pillow for image handling
+# Pillow 用于图像处理
+Pillow>=10.0.0
